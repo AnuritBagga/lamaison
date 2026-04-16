@@ -1,6 +1,15 @@
 # La Maison — Restaurant Reservation System
 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/8e8a82e9-9591-4e5a-b5f9-ec3cf7484264" />
+
+
+
+
 Full-stack app: **Spring Boot (JWT)** backend + **React (Vite)** frontend.
+
+
+<img width="1920" height="1200" alt="Screenshot (527)" src="https://github.com/user-attachments/assets/d01d91f3-d460-4cd0-b654-0cca0270608b" />
+
 
 ---
 
